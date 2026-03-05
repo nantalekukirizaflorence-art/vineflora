@@ -1,0 +1,56 @@
+.HERO{
+    background-color: rgb(44, 247, 236);
+    padding: 30px;
+    border-radius: 30px;
+    border: solid ;
+    margin: 20px;
+
+
+}
+.mision{
+ background-color: rgb(114, 66, 102);
+
+
+
+}
+
+.ABOUT{
+background-color: rgb(48, 166, 245);
+border-radius: 30px;
+border: solid black;
+padding: 30px;
+margin: 20px;
+}
+
+.container{ 
+    border-radius: 30px;
+    border: ;
+}
+
+.container2{
+background-color: rgb(231, 52, 151);
+padding: 40px;
+border-radius: 30px;}s
+
+
+
+a:link{
+    color: rgb(53, 96, 160);
+    background: transparent;
+    text-decoration: none;
+ }
+ a:link{
+color: rgb(17, 11, 8);
+background: transparent;
+text-decoration:none;
+
+ }
+ .contact{
+    background-color: rgb(226, 208, 41);
+    border-radius: 30px;
+    padding: 40px;
+
+ }
+ .container3{
+    display: flex;
+ }
